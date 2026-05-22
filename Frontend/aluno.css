@@ -1,0 +1,98 @@
+/* Configurações Globais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Card do Aluno (Conteúdo Principal) */
+.aluno {
+    background-color: #ffffff;
+    max-width: 400px;
+    margin: 3rem auto;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+    text-align: center;
+}
+
+.aluno img {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1a1a1a;
+    transition: transform 0.3s ease;
+}
+
+.aluno img:hover {
+    transform: scale(1.05);
+}
+
+.aluno h2 {
+    color: #1a1a1a;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Botão de Sair */
+#logout-button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    width: 100%;
+}
+
+#logout-button:hover {
+    background-color: #bd2130;
+}
+
+#logout-button:active {
+    transform: scale(0.98);
+}
+
+/* Rodapé */
+.footer {
+    background-color: #1a1a1a;
+    color: #888;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}
+
+.footer p {
+    margin: 0;
+}
